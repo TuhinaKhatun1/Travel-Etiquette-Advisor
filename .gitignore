@@ -1,0 +1,25 @@
+# Secrets
+**/application.properties
+.env
+
+# Java
+target/
+
+# Node
+node_modules/
+dist/
+package-lock.json
+
+# Temp / backup files
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.~*
+*~
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

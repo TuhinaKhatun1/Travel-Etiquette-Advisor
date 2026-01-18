@@ -1,0 +1,33 @@
+### Create India
+POST http://localhost:8080/api/countries
+Authorization: Basic admin admin123
+Content-Type: application/json
+
+{
+  "name": "India",
+  "code": "IN",
+  "description": "South Asian country with diverse cultures",
+  "continent": "Asia",
+  "capital": "New Delhi",
+  "language": "Hindi, English",
+  "currency": "Indian Rupee"
+}
+
+### Create Japan
+POST http://localhost:8080/api/countries
+Authorization: Basic admin admin123
+Content-Type: application/json
+
+{
+  "name": "Japan",
+  "code": "JP",
+  "description": "East Asian island nation",
+  "continent": "Asia",
+  "capital": "Tokyo",
+  "language": "Japanese",
+  "currency": "Japanese Yen"
+}
+
+### Get all countries
+GET http://localhost:8080/api/countries
+Authorization: Basic admin admin123
